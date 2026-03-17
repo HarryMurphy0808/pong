@@ -2,7 +2,7 @@ import pygame
 import random
 
 SCREEN_WIDTH = 900
-SCREEN_HEIGHT = 740
+SCREEN_HEIGHT = 720
 BLACK = (0, 0, 0)
 WHITE = (255, 255, 255)
 def main():
